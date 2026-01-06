@@ -1,0 +1,16 @@
+# Virtual Environment
+cold_email/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+notebooks
+
+# OS files
+.DS_Store
+.vscode/
